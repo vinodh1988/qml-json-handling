@@ -1,0 +1,5 @@
+{
+    "name": "ChatGPT",
+    "version": 1,
+    "features": ["AI", "QML", "C++ Integration"]
+}

@@ -1,0 +1,14 @@
+-rootPath
+D:/qml/JsonProject
+-cmake-output
+-output-file
+D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/qml_imports/appJsonProject_build.cmake
+-importPath
+D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/JsonProject
+-importPath
+D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-importPath
+D:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_JsonProject.qrc
+D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appJsonProject_raw_qml_0.qrc

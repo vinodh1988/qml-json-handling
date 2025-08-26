@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/JsonProject">D:/qml/JsonProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/JsonProject</file>
+
+  </qresource>
+</RCC>

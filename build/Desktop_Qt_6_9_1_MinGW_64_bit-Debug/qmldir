@@ -1,0 +1,7 @@
+module JsonProject
+linktarget appJsonProjectplugin
+optional plugin appJsonProjectplugin
+classname JsonProjectPlugin
+typeinfo appJsonProject.qmltypes
+prefer :/qt/qml/JsonProject/
+

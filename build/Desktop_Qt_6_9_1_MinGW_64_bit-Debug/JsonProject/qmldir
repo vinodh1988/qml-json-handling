@@ -1,0 +1,4 @@
+module JsonProject
+typeinfo appJsonProject.qmltypes
+prefer :/qt/qml/JsonProject/
+
